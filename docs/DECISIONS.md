@@ -69,7 +69,7 @@ Clients keep a confirmed copy and a pending queue; the visible document is the c
 - Each technique has a query flag (`no-visible`, `no-guards`, `no-stable`, `no-batch`, `no-shallow`, `no-memo`) read once per page load. `npm run bench` measures every size with all on and with each one off.
 
 **Consequences.**
-- At 2,000 nodes the diagram opens in about 160 ms, a drag holds 60 fps and re-renders only the dragged node. Render counts are asserted in unit tests, so a regression fails CI even though the benchmark is not part of it.
+- At 2,000 nodes the diagram opens in about 160 ms, a drag takes 6.5 ms median per pointer move with frames at 16.8 ms p95 (60 fps), and re-renders only the dragged node ([benchmark results](benchmarks/benchmark-results.md)). Render counts are asserted in unit tests, so a regression fails CI even though the benchmark is not part of it.
 - Zooming out is still slow: each tick mounts the nodes that come into view (zoom frame p95 83 to 100 ms). A simplified drawing at low zoom would be next; it is not built.
 - Exporting a large diagram takes as long as opening it without culling.
 
