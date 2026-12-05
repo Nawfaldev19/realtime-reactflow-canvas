@@ -116,7 +116,7 @@ The ten decisions that shape the system are written up as ADRs, with every small
 
 ## Project status
 
-A portfolio project, feature-complete for what it sets out to show and maintained. It is not deployed yet; run it locally with `bin/dev`. A free Render setup is ready in [DEPLOY.md](DEPLOY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+A portfolio project, feature-complete for what it sets out to show and maintained. It runs live on Render's free tier (see the live demo link above); run it locally with `bin/dev`. The Render setup is in [DEPLOY.md](DEPLOY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Author
 
